@@ -5,7 +5,12 @@
   "description": "Translates mod descriptions to your language",
   "developer": "Blu3Balled",
   "geode": "6.1.0",
-  "gd": "2.2091",
+  "gd": {
+    "windows": "2.2091",
+    "android": "2.2091",
+    "mac": "2.2091",
+    "ios": "2.2091"
+  },
   "repository": "https://github.com/sandibek1/Translate-Mods",
   "tags": ["utility", "translation"],
   "settings": {
