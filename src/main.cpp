@@ -2,7 +2,6 @@
 #include <Geode/modify/CCLabelBMFont.hpp>
 using namespace geode::prelude;
 
-// ТОЛЬКО описания модов
 std::unordered_map<std::string, std::string> translations = {
     {"A multiplayer mod for Geometry Dash!", "Мультиплеер мод для Geometry Dash!"},
     {"Play with your friends in real time!", "Играй с друзьями в реальном времени!"},
