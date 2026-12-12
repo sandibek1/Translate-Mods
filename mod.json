@@ -2,8 +2,8 @@
   "id": "sandibek1.translate-mods",
   "name": "Translate Mods",
   "version": "v1.0.0",
-  "description": "Translates mod descriptions to your language!".
-  "developer": "Blu3Balled",
+  "description": "Translates mod descriptions to your language",
+  "developer": "sandibek1",
   "geode": "6.1.0",
   "gd": {
     "windows": "2.2091",
