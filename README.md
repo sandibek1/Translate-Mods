@@ -1,2 +1,4 @@
 # Translate-Mods
-mod for geode
+Translates every on Geode!
+# Credits
+Blu3Balled
