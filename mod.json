@@ -3,7 +3,7 @@
   "name": "Translate Mods",
   "version": "v1.0.0",
   "description": "Translates mod descriptions to your language",
-  "developer": "sandibek1",
+  "developer": "Blu3Balled",
   "geode": "6.1.0",
   "gd": {
     "win": "2.2091",
@@ -14,12 +14,11 @@
   "repository": "https://github.com/sandibek1/Translate-Mods",
   "tags": ["utility", "translation"],
   "settings": {
-    "language": {
-      "name": "Language",
-      "description": "Choose translation language",
-      "type": "string",
-      "default": "ru",
-      "one-of": ["ru", "kk", "tr", "en"]
-    }
+  "google-translate": {
+    "name": "Translate In Goolge",
+    "description": "Open Google-translate",
+    "type": "bool",
+    "default": false
   }
 }
+    
