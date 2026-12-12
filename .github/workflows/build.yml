@@ -6,9 +6,9 @@ jobs:
     strategy:
       matrix:
         config:
-          - { name: "Windows", os: windows-latest, platform: Win64 }
-          - { name: "Android32", os: ubuntu-latest, platform: Android32 }
-          - { name: "Android64", os: ubuntu-latest, platform: Android64 }
+          - { name: "Windows", os: windows-latest, target: Win64 }
+          - { name: "Android32", os: ubuntu-latest, target: Android32 }
+          - { name: "Android64", os: ubuntu-latest, target: Android64 }
     name: ${{ matrix.config.name }}
     runs-on: ${{ matrix.config.os }}
     steps:
@@ -16,5 +16,5 @@ jobs:
       - name: Build Mod
         uses: geode-sdk/build-geode-mod@main
         with:
-          platform: ${{ matrix.config.platform }}
+          target: ${{ matrix.config.target }}
           combine: true
